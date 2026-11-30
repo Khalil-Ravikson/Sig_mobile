@@ -23,6 +23,9 @@ abstract class LoginResponseDto with _$LoginResponseDto {
     required String nome,
     required List<VinculoDto> vinculos,
     required String tokenTemporario,
+
+    /// Só no modo debug do BFF: objeto do SIGWS com o CPF mascarado.
+    Map<String, dynamic>? debugSigws,
   }) = _LoginResponseDto;
 
   factory LoginResponseDto.fromJson(Map<String, dynamic> json) =>

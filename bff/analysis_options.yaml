@@ -1,0 +1,20 @@
+include: package:lints/recommended.yaml
+
+analyzer:
+  language:
+    strict-casts: true
+    strict-inference: true
+    strict-raw-types: true
+
+linter:
+  rules:
+    # Campos privados com parametro nomeado publico: a regra sugeriria
+    # trocar o nome do parametro; preferimos manter a API clara.
+    prefer_initializing_formals: false
+    prefer_single_quotes: true
+    always_declare_return_types: true
+    avoid_print: true
+    prefer_final_locals: true
+    require_trailing_commas: true
+    unawaited_futures: true
+    directives_ordering: true

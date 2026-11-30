@@ -22,6 +22,7 @@ Tela de login e vínculo para docentes e discentes, com dados mockados, enquanto
 | Login por CPF e senha | feito | `lib/features/auth`; contra o mock |
 | Escolha de vínculo (pulada se só houver 1) | feito | `POST /auth/vinculo` troca o token temporário pelo definitivo |
 | Token seguro + interceptor Bearer | feito | `flutter_secure_storage` |
+| Login real via BFF (protótipo) | feito (teste local) | `bff/` em Dart entre o app e o SIGWS; vínculos provisórios; demais rotas aguardam a CTIC (`docs/BFF.md`) |
 | Início e Turmas (alpha) | feito, **JSON fictício** | `features/inicio`, `features/turmas`; `assets/mock/`; sem API. Substitui a Home antiga |
 | Entrar com a digital (retorno, falha, convite) | em andamento | branch `feat/login-biometria`; telas e view models existem, **ainda não ligados ao router** (no alpha, só o interruptor simulado em Configurações) |
 | Turma virtual (Resumo, Frequência, Notas) | feito (alpha), **JSON fictício** | `features/turmas`; Materiais e Atividades só o chip "em breve" |

@@ -151,3 +151,6 @@ Segue o Figma (`06 — Discente` › "Perfil (oficial) · identidade centralizad
 
 ## Alto contraste e movimento reduzido (alpha M5, 2026-11-26)
 O Figma não desenha o modo de alto contraste; esta é a proposta implementada (`core/theme/contraste_app.dart`), a confirmar com o design: fundo das telas e preenchimentos tonais viram branco, a sombra suave sai, e cartões, fichas, chips, campos, seletores e selos ganham borda de 1,5 px em marinho (no selo, na cor do próprio selo). Fios de lista, setas e interruptor desligado usam `textoSecundario`; a trilha do anel usa `textoSuave`; a barra inferior ganha contorno. Vale também quando o sistema pede contraste alto. Movimento reduzido, medição e pontos de atenção: `docs/DESEMPENHO-ALPHA.md`.
+
+## Painel de alpha/debug (2026-11-30, fora do Figma)
+Só com `main_dev` (BFF): cartão `avisoFundo` no topo do Início, com título "ALPHA · DEBUG · dados reais via BFF", nome, vínculo e matrícula recebidos, e a lista de funções (toque abre a tela real). O erro "Algo deu errado. Tente de novo, fale com a CTIC ou abra um chamado." usa o `EstadoErro` existente. Extrapolação para o time ver o que é real; **remover antes do piloto** e, se o design quiser mensagem de ajuda com botões (CTIC/chamado), desenhar no Figma.

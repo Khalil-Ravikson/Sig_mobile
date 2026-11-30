@@ -70,6 +70,7 @@ sem login → `/login`; logado sem vínculo → `/vinculo`; com vínculo → `/i
 
 ## Integrações e backend
 - **API do SIGUEMA** (Java): existe, sem acesso liberado. O contrato usado é **proposto pelo app** em `mock/openapi.yaml`. Se a API real divergir, um adaptador/BFF traduz para este contrato.
+- **BFF (protótipo, proposta)**: `bff/`, em Dart (só `crypto`), entre o app e o SIGWS (`POST /api/login` da intranet). Guarda o `apptoken`, emite o token de sessão e devolve o contrato do app. O login real não traz token nem vínculos, por isso os vínculos são provisórios. Passo a passo em `docs/BFF.md`; decisão em `docs/adr/0002-bff-em-dart.md`. Fora do `flutter analyze` da raiz. No app, `lib/backend_indisponivel.dart` (fachada) faz as telas sem rota real mostrarem o erro amigável (`RecursoIndisponivel`); `main_dev.dart` usa `backendOverrides()`.
 - **Mock**: WireMock em Docker (`mock/`), porta 4010. CPFs fictícios em `mock/README.md`. Manter `openapi.yaml` e `wiremock/mappings/` sincronizados.
 - **SIGAA**: integração planejada, sem acesso ainda.
 - **CI** (`.github/workflows/ci.yml`): `pub get`, `build_runner`, `dart format --set-exit-if-changed`, `analyze`, `test`.

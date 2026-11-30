@@ -10,6 +10,7 @@ class AuthMapper {
     nome: dto.nome,
     vinculos: dto.vinculos.map(vinculo).toList(),
     tokenTemporario: dto.tokenTemporario,
+    debugSigws: dto.debugSigws,
   );
 
   static Vinculo vinculo(VinculoDto dto) => Vinculo(
