@@ -28,6 +28,14 @@ class ErroServidor extends AppError {
   const ErroServidor() : super('Erro no servidor. Tente novamente.');
 }
 
+/// A função existe no app, mas o backend ainda não a entrega (alpha/debug).
+class RecursoIndisponivel extends AppError {
+  const RecursoIndisponivel()
+    : super(
+        'Algo deu errado. Tente de novo, fale com a CTIC ou abra um chamado.',
+      );
+}
+
 class ErroDesconhecido extends AppError {
   const ErroDesconhecido() : super('Algo deu errado.');
 }

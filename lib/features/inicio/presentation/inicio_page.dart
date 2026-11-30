@@ -19,9 +19,11 @@ import '../../auth/presentation/sessao_provider.dart';
 import '../../shell/presentation/widgets/barra_bolha.dart';
 import '../../turmas/presentation/resumo_semestre_provider.dart';
 import 'inicio_view_model.dart';
+import 'painel_debug_provider.dart';
 import 'widgets/cartao_resumo_semestre.dart';
 import 'widgets/esqueleto_inicio.dart';
 import 'widgets/grupo_provas.dart';
+import 'widgets/painel_dados_reais.dart';
 
 /// Aba Início: resumo do semestre (CR e integralização) e as próximas provas.
 class InicioPage extends ConsumerWidget {
@@ -83,6 +85,16 @@ class InicioPage extends ConsumerWidget {
               ],
             ),
           ),
+          if (ref.watch(painelDebugProvider))
+            const Padding(
+              padding: EdgeInsets.fromLTRB(
+                AppSpace.margemTela,
+                AppSpace.s24,
+                AppSpace.margemTela,
+                0,
+              ),
+              child: PainelDadosReais(),
+            ),
           Padding(
             padding: const EdgeInsets.fromLTRB(
               AppSpace.margemTela,

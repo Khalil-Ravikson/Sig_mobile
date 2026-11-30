@@ -10,5 +10,9 @@ abstract class ResultadoLogin with _$ResultadoLogin {
     required String nome,
     required List<Vinculo> vinculos,
     required String tokenTemporario,
+
+    /// Alpha/debug: objeto bruto do SIGWS (CPF mascarado), só para exibir.
+    /// Nunca vai para log nem para o disco.
+    Map<String, dynamic>? debugSigws,
   }) = _ResultadoLogin;
 }

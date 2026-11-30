@@ -19,6 +19,7 @@ Future<ProviderContainer> abrirPagina(
   Widget pagina, {
   required SemestreRepository repositorio,
   bool reduzirAnimacoes = false,
+  List<Override> extras = const [],
 }) async {
   tester.view.physicalSize = const Size(393, 852);
   tester.view.devicePixelRatio = 1;
@@ -29,6 +30,7 @@ Future<ProviderContainer> abrirPagina(
     overrides: <Override>[
       semestreRepositoryProvider.overrideWithValue(repositorio),
       relogioProvider.overrideWithValue(relogioDeTeste),
+      ...extras,
     ],
   );
   addTearDown(container.dispose);
