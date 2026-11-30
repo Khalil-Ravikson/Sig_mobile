@@ -70,3 +70,6 @@ obsidian/
 Thumbs.db
 *.log
 coverage/
+
+# --- Auditorias locais (não versionar) ---
+docs/auditorias/
