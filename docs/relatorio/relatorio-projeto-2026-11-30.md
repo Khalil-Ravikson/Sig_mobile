@@ -1,4 +1,4 @@
-# Relatório do projeto SIGUEMA Mobile — alfa 0.1
+# Relatório do projeto SIGUEMA Mobile — alfa 0.0.1
 
 | Campo | Valor |
 |---|---|
@@ -111,7 +111,7 @@ Ficam em `scripts/`. Nenhum imprime CPF, senha ou token.
 
 **Cuidado:** a opção `-Completo` (testar-login-sigws) e a opção `-DadosDebug` (bff-iniciar) mostram dados pessoais no terminal. Use só com CPF de teste e nunca cole essa saída em chat, PR ou documento.
 
-## 8. Alfa 0.1 para reunião
+## 8. Alfa 0.0.1 para reunião
 
 - **Arquivo:** `build/app/outputs/flutter-apk/SIGUEMA-alfa-demo-2026-11-30.apk` (52,5 MB, gerado do `main_alpha`, sem API).
 - **O que mostra:** login (com dados fictícios), Início, Turmas e turma virtual, Documentos, Perfil, Configurações e Ajuda.
@@ -146,7 +146,7 @@ Resumo da ADR 0011, para explicar em reunião:
 2. **Branches curtas:** `feat/`, `fix/`, `docs/`, `chore/`, `test/`, `refactor/`. Uma branch, um assunto.
 3. **Contrato antes da tela:** a tela só é pronta com contrato, mock e testes de estado (carregando, vazio, erro, sem conexão, indisponível).
 4. **Capacidade antes da rota:** tela nunca chama rota que não foi confirmada.
-5. **Marcos de alfa:** `alpha-0.1` (demonstração), `alpha-0.2` (capacidades e planos B).
+5. **Marcos de alfa:** `alpha-0.0.1` (demonstração), `alpha-0.2` (capacidades e planos B).
 6. **Padrões para escalar:**
    - Repository com três implementações (API, JSON do alfa, mock WireMock), trocáveis sem mexer na tela.
    - Capacidades e feature flags vindos do BFF, para ligar uma função sem novo build.
@@ -196,7 +196,7 @@ Resumo da ADR 0011, para explicar em reunião:
 10. **Monitoramento (ADR 0007) e cache (ADR 0008):** concorda em adiar ambos?
 11. **Segredos (ADR 0009):** os segredos de homologação ficam no cofre do GitHub ou no servidor da CTIC?
 12. **Distribuição (ADR 0010):** o alfa de reunião pode ser enviado por canal interno? Quem é o titular das contas de loja?
-13. **Padrões (ADR 0011):** aceita `main` como branch oficial, PRs curtos e as tags `alpha-0.1` e `alpha-0.2`? Quem revisa os PRs?
+13. **Padrões (ADR 0011):** aceita `main` como branch oficial, PRs curtos e as tags `alpha-0.0.1` e `alpha-0.2`? Quem revisa os PRs?
 
 **Bloco 3 — Pedidos à CTIC (você ou o gestor encaminha)**
 14. Lista de rotas que o acesso atual pode chamar e o que existe para turmas, frequência, notas, resumo, documentos e perfil (ver `docs/API-ROTAS.md`, seção 4).
@@ -207,7 +207,7 @@ Resumo da ADR 0011, para explicar em reunião:
 **Bloco 4 — Pontos de cuidado**
 18. **Modo debug do BFF:** confirma que o modo que devolve o cadastro completo do serviço da CTIC fica só para testes locais e pode ser desligado de vez antes do piloto?
 19. **Telefone e e-mail de suporte:** o alfa mostra o e-mail de suporte (NTI) na tela de login. Esse endereço está correto para exibir ao aluno?
-20. **Nome do alfa:** o alfa atual é 0.0.1 no código e 0.1 neste relatório. Qual nome usamos?
+20. **Nome do alfa:** decidido: o alfa atual se chama 0.0.1, como no código. Confirma o próximo marco como 0.2, ou prefere 0.0.2?
 
 ## 13. Limitações deste relatório
 
@@ -222,4 +222,5 @@ Resumo da ADR 0011, para explicar em reunião:
 
 | Versão | Data | Alteração |
 |---|---|---|
-| 1.0 | 30/11/2026 | Primeiro relatório do alfa 0.1, por Khalil Ravikson |
+| 1.0 | 30/11/2026 | Primeiro relatório do alfa 0.0.1, por Khalil Ravikson |
+| 1.1 | 30/11/2026 | Nome do alfa atual confirmado como 0.0.1 |

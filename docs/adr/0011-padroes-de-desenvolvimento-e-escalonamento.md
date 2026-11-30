@@ -15,7 +15,7 @@
 - `main` é a branch oficial. Toda mudança entra por PR revisado pelo outro dev.
 - Branches curtas: `feat/`, `fix/`, `docs/`, `chore/`, `test/`, `refactor/` (já no `AGENTS.md`).
 - Uma branch = um assunto. Se passar de ~400 linhas, dividir.
-- Alfa por marco: `alpha-0.1` (demonstração, tag na `main`), `alpha-0.2` (capacidades e planos B; ver goal no relatório).
+- Alfa por marco: `alpha-0.0.1` (demonstração, tag na `main`), `alpha-0.2` (capacidades e planos B; ver goal no relatório).
 
 ### 2. Contrato antes da tela (contract-first)
 - Antes de uma tela consumir dado, o contrato entra no `mock/openapi.yaml` e no mock WireMock.
@@ -59,7 +59,7 @@
 
 ## Perguntas para decidir
 1. Você aceita `main` como branch oficial e PRs curtos com revisão cruzada?
-2. Aceita `alpha-0.1` e `alpha-0.2` como tags de marco?
+2. Aceita `alpha-0.0.1` e `alpha-0.2` como tags de marco?
 3. Quem é o outro dev revisor de cada PR (nome e papel)?
 
 ## Histórico
