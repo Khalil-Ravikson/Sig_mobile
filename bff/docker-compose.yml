@@ -1,0 +1,11 @@
+# Sobe o BFF em Docker: `docker compose up --build` (dentro de bff/).
+# Le SIGWS_URL, SIGWS_APPNAME, SIGWS_APPTOKEN (e opcionalmente BFF_SEGREDO) do
+# .env da raiz do projeto (que NAO e versionado).
+# Ver o log: `docker compose logs -f bff`.
+services:
+  bff:
+    build: .
+    env_file: ../.env
+    ports:
+      - "4020:4020"
+    restart: unless-stopped
